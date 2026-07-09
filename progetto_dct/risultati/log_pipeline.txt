@@ -1,0 +1,41 @@
+
+=== 160x160.bmp (160x160 px) ===
+caso         blocchi    RMSE  RMSE_Parseval  energia%  (auto-verifica)
+----------------------------------------------------------------------
+F=8, d=14        400    1.22         1.6568    99.99%  Parseval:OK
+F=8, d=7         400   22.76        26.9710    97.76%  Parseval:OK
+F=8, d=2         400   81.66        82.7841    78.92%  Parseval:OK
+F=16, d=4        100   80.82        83.4371    78.59%  Parseval:OK
+F=32, d=8         25   74.58        77.9577    81.31%  Parseval:OK
+
+=== bridge.bmp (2749x4049 px) ===
+caso         blocchi    RMSE  RMSE_Parseval  energia%  (auto-verifica)
+----------------------------------------------------------------------
+F=8, d=14     173558    0.10         0.1369   100.00%  Parseval:OK
+F=8, d=7      173558    2.10         2.0838    99.94%  Parseval:OK
+F=8, d=2      173558    9.32         9.3569    98.83%  Parseval:OK
+F=16, d=4      43263    8.84         8.8917    98.94%  Parseval:OK
+F=32, d=8      10710    8.61         8.6580    99.00%  Parseval:OK
+
+=== cathedral.bmp (2000x3008 px) ===
+caso         blocchi    RMSE  RMSE_Parseval  energia%  (auto-verifica)
+----------------------------------------------------------------------
+F=8, d=14      94000    0.09         0.1254   100.00%  Parseval:OK
+F=8, d=7       94000    1.74         1.7252    99.93%  Parseval:OK
+F=8, d=2       94000    7.40         7.4166    98.72%  Parseval:OK
+F=16, d=4      23500    7.26         7.2710    98.77%  Parseval:OK
+F=32, d=8       5828    7.16         7.1725    98.81%  Parseval:OK
+
+=== deer.bmp (1011x661 px) ===
+caso         blocchi    RMSE  RMSE_Parseval  energia%  (auto-verifica)
+----------------------------------------------------------------------
+F=8, d=14      10332    0.13         0.1537   100.00%  Parseval:OK
+F=8, d=7       10332    2.61         2.6202    99.77%  Parseval:OK
+F=8, d=2       10332    8.49         8.5386    97.61%  Parseval:OK
+F=16, d=4       2583    8.41         8.4403    97.66%  Parseval:OK
+F=32, d=8        620    8.46         8.4810    97.69%  Parseval:OK
+
+Nota: 'RMSE' e' quello finale (dopo arrotondamento+clip);
+'RMSE_Parseval' = sqrt(energia tagliata / n_pixel) e deve coincidere
+con l'RMSE pre-clip (identita' di Parseval, DCT ortonormale).
+Confronti salvati in: E:\DazaiThings\UNIVERSITA\MCS\MCS\progetto_dct\risultati

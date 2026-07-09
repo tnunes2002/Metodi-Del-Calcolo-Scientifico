@@ -1,0 +1,5 @@
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+pillow>=10.0
+# tkinter fa parte della libreria standard di Python (nessuna installazione)
